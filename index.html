@@ -94,7 +94,8 @@ a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
 /* chi lo fa */
 .chi{background:var(--sabbia)}
 .chi .lead{max-width:46em;margin:18px 0 36px}
-.loghi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.loghi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.loghi .jr img{max-height:100px}
 .loghi div{background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;min-height:170px}
 .loghi img{max-height:120px;width:auto;object-fit:contain}
 .loghi .comune img{max-height:110px}
@@ -130,6 +131,7 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
  .giorni{grid-template-columns:minmax(0,1fr)}
  .parco .wrap,.partner .wrap,.contatti .wrap{grid-template-columns:minmax(0,1fr)}
  .loghi{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .loghi .jr{grid-column:1/-1}
 }
 @media (max-width:600px){
  .hero .wrap{grid-template-columns:minmax(0,1fr)}
@@ -241,6 +243,7 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
    </div>
   </div>
   <div class="loghi">
+   <div class="jr"><img src="img/jamrock.png" alt="Jamrock Festival, Associazione Jamrock ETS" width="900" height="537" loading="lazy"></div>
    <div class="comune"><img src="img/comune_patrocinio.png" alt="Con il patrocinio della Città di Vicenza" width="1013" height="595" loading="lazy"></div>
    <div><img src="img/cgil.png" alt="CGIL" width="500" height="688" loading="lazy"></div>
    <div><img src="img/cisl.png" alt="CISL" width="700" height="700" loading="lazy"></div>

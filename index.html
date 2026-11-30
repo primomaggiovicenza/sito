@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festival del 1° Maggio · Vicenza</title>
+<meta name="description" content="Festival del 1° Maggio, Vicenza, Parco della Pace: 30 aprile, 1 e 2 maggio 2027. Tre giorni di musica, lavoro e comunità.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* VOICE: festa popolare di una città, calda e diretta, senza enfasi
+   IDEA: il manifesto della festa del lavoro, con il sole che sorge e gli archi del logo
+   PICTURE: il logo grande su crema, con archi e sole che escono dai bordi
+   COLOUR and TYPE: verde scuro, crema, arancio, giallo, bordeaux dal logo; League Spartan + Public Sans
+   LAYOUT: bande piene a tutta larghezza, tre giornate in colonna, mappa grande, partner, contatti */
+:root{color-scheme:light;--verde:#0E4621;--acqua:#075C49;--bordeaux:#880107;--arancio:#F8580E;--giallo:#FBBF1F;--oliva:#B8B51C;--crema:#FDF8F2;--sabbia:#F3EADB;--testo:#33413A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--crema);color:var(--testo);font:17px/1.6 'Public Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'League Spartan',Arial,sans-serif;color:var(--verde);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:26px;font-weight:800}
+p{margin:0 0 14px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+
+/* barra di navigazione */
+nav{position:sticky;top:0;z-index:5;background:var(--verde);color:var(--crema)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);flex-wrap:wrap}
+nav .marchio{font:800 20px/1 'League Spartan',Arial,sans-serif;text-decoration:none;color:var(--crema)}
+nav ul{display:flex;gap:6px 22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--giallo)}
+a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
+
+/* apertura */
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;position:relative;z-index:1}
+.hero .logo{width:100%;max-width:400px;justify-self:center}
+.hero h1{font-size:clamp(44px,6.4vw,92px);font-weight:800;margin-bottom:22px}
+.hero .quando{font:700 clamp(22px,2.4vw,30px)/1.25 'League Spartan',Arial,sans-serif;color:var(--bordeaux);margin-bottom:18px}
+.hero .intro{font-size:19px;max-width:34em}
+.hero .sole{position:absolute;right:-140px;bottom:-140px;width:min(520px,60vw);height:auto;z-index:0;opacity:.95}
+.pulsanti{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.pieno{background:var(--arancio);color:#2A0F02}
+.btn.vuoto{border:2px solid var(--verde);color:var(--verde)}
+.btn:hover{filter:brightness(1.05)}
+
+/* tre giornate */
+.giornate{background:var(--verde);color:var(--crema)}
+.giornate h2{color:var(--crema)}
+.giornate .lead{max-width:44em;margin:18px 0 40px;color:#E3EDE4}
+.giorni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.giorno{background:var(--crema);color:var(--testo);border-top:12px solid var(--arancio);padding:28px 28px 30px;display:flex;flex-direction:column}
+.giorno.cuore{background:var(--giallo);border-top-color:var(--bordeaux);color:#2B2200}
+.giorno.oliva{border-top-color:var(--oliva)}
+.giorno .data{font-weight:700;color:var(--bordeaux);margin-bottom:6px}
+.giorno h3{margin-bottom:14px}
+.giorno .tag{font-weight:700;font-size:15px;margin-top:auto;padding-top:10px}
+.giorno.cuore .etichetta{display:inline-block;background:var(--verde);color:var(--crema);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:12px;align-self:flex-start}
+
+/* parco */
+.parco .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px);align-items:start}
+.parco figure{margin:0}
+.parco figure img{width:100%;border-radius:6px;box-shadow:0 18px 40px -24px rgba(14,70,33,.55)}
+.parco figcaption{font-size:14px;color:#5D665F;margin-top:10px}
+.parco .foto{margin-top:24px;border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* chi lo fa */
+.chi{background:var(--sabbia)}
+.chi .lead{max-width:46em;margin:18px 0 36px}
+.loghi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.loghi div{background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;min-height:170px}
+.loghi img{max-height:120px;width:auto;object-fit:contain}
+.loghi .comune img{max-height:110px}
+.org{margin-top:28px;max-width:46em}
+
+/* partner */
+.partner .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.partner img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.partner ul{padding-left:20px;margin:16px 0 0}
+.partner li{margin-bottom:8px}
+
+/* contatti */
+.contatti{background:var(--bordeaux);color:#FBEAE6}
+.contatti h2{color:var(--crema)}
+.contatti .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.recapiti{display:grid;gap:14px;margin-top:8px}
+.recapiti div{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.recapiti span{font-weight:700;color:var(--giallo);width:4.5em;flex:none}
+.recapiti a,.recapiti b{font-size:20px;color:var(--crema);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.recapiti a:hover{text-decoration:underline}
+
+footer{background:var(--verde);color:#CFE0D3;font-size:14px}
+footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+ .giorni{grid-template-columns:minmax(0,1fr)}
+ .parco .wrap,.partner .wrap,.contatti .wrap{grid-template-columns:minmax(0,1fr)}
+ .loghi{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .logo{max-width:220px}
+ .hero .sole{width:320px;right:-120px;bottom:-120px}
+ nav ul{gap:4px 16px}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigazione principale">
+ <div class="wrap">
+  <a class="marchio" href="#inizio">1° Maggio Vicenza</a>
+  <ul>
+   <li><a href="#festival">Il festival</a></li>
+   <li><a href="#parco">Il parco</a></li>
+   <li><a href="#chi">Chi lo fa</a></li>
+   <li><a href="#partner">Partner</a></li>
+   <li><a href="#contatti">Contatti</a></li>
+  </ul>
+ </div>
+</nav>
+
+<header class="band hero" id="inizio">
+ <svg class="sole" viewBox="0 0 520 520" aria-hidden="true">
+  <circle cx="520" cy="520" r="500" fill="#F8580E"/>
+  <circle cx="520" cy="520" r="420" fill="#FDF8F2"/>
+  <circle cx="520" cy="520" r="350" fill="#075C49"/>
+  <circle cx="520" cy="520" r="280" fill="#FDF8F2"/>
+  <circle cx="520" cy="520" r="200" fill="#FBBF1F"/>
+ </svg>
+ <div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Logo del Festival del 1° Maggio di Vicenza" width="750" height="1290">
+  <div>
+   <h1>Festival del 1° Maggio</h1>
+   <p class="quando">Vicenza, Parco della Pace<br>30 aprile, 1 e 2 maggio 2027</p>
+   <p class="intro">Tre giorni di festa sul ponte del 1° maggio, con ingresso libero il sabato e la domenica. Concerti, incontri sul lavoro e un grande picnic nel parco, per tutta la città.</p>
+   <div class="pulsanti">
+    <a class="btn pieno" href="#festival">Il programma</a>
+    <a class="btn vuoto" href="#partner">Diventa partner</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="band giornate" id="festival">
+ <div class="wrap">
+  <h2>Tre giornate, tre pubblici</h2>
+  <p class="lead">Il venerdì sera la musica per i ragazzi, la domenica il picnic delle famiglie. In mezzo il sabato, la Festa dei Lavoratori, che è il cuore del festival. Gli artisti li annunceremo nei prossimi mesi.</p>
+  <div class="giorni">
+   <article class="giorno">
+    <p class="data">Venerdì 30 aprile, sera</p>
+    <h3>Notte dei giovani</h3>
+    <p>Il grande concerto serale con artisti della scena indie, urban e pop italiana. Prima e dopo, dj set e gruppi del territorio.</p>
+    <p class="tag">Ingresso a pagamento</p>
+   </article>
+   <article class="giorno cuore">
+    <span class="etichetta">Il cuore del festival</span>
+    <p class="data">Sabato 1° maggio</p>
+    <h3>Festa dei Lavoratori</h3>
+    <p>Per tutto il giorno incontri, talk e testimonianze sul lavoro e sui temi sociali, curati con CGIL, CISL e UIL, e la celebrazione ufficiale con l’Amministrazione comunale. La sera il concerto principale.</p>
+    <p class="tag">Ingresso libero con offerta simbolica</p>
+   </article>
+   <article class="giorno oliva">
+    <p class="data">Domenica 2 maggio</p>
+    <h3>Chic-Nic</h3>
+    <p>Il grande picnic nel parco: musica acustica, laboratori e spettacoli per bambini, il mercato dei produttori e degli artigiani vicentini.</p>
+    <p class="tag">Ingresso libero con offerta simbolica</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band parco" id="parco">
+ <div class="wrap">
+  <div>
+   <h2>Al Parco della Pace</h2>
+   <p style="margin-top:18px">Il festival si tiene al Parco della Pace, nato dove c’era l’aeroporto Dal Molin: 630.000 metri quadri di prati e percorsi aperti alla città. È lo stesso parco di Hangar Palooza, che organizziamo da tre edizioni.</p>
+   <p>Ci saranno il palco principale, l’area conferenze, gli spazi di sindacati e associazioni, food truck e bar, le aree picnic, il mercatino e i gonfiabili per i più piccoli.</p>
+   <img class="foto" src="img/hp_famiglie_parco.jpg" alt="Famiglie e aquiloni sulla collina del Parco della Pace" width="1600" height="1072" loading="lazy">
+  </div>
+  <figure>
+   <img src="img/mappa.jpg" alt="Mappa del festival al Parco della Pace: palco, area conferenze, spazi CGIL CISL UIL, food truck, bar, mercatino, aree picnic, gonfiabili, ingressi, servizi e fermata navette" width="2576" height="1449" loading="lazy">
+   <figcaption>Planimetria indicativa: posizioni e dimensioni delle strutture non sono in scala.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band chi" id="chi">
+ <div class="wrap">
+  <h2>Chi lo fa</h2>
+  <p class="lead">Il festival nasce da un tavolo comune tra il Comune di Vicenza e le tre confederazioni sindacali. L’organizzazione è dell’Associazione Jamrock.</p>
+  <div class="loghi">
+   <div class="comune"><img src="img/comune_patrocinio.png" alt="Con il patrocinio della Città di Vicenza" width="1013" height="595" loading="lazy"></div>
+   <div><img src="img/cgil.png" alt="CGIL" width="500" height="688" loading="lazy"></div>
+   <div><img src="img/cisl.png" alt="CISL" width="700" height="700" loading="lazy"></div>
+   <div><img src="img/uil.png" alt="UIL" width="440" height="386" loading="lazy"></div>
+  </div>
+  <p class="org">Jamrock è l’associazione che a Vicenza organizza il Jamrock Festival, arrivato a quindici edizioni, e Hangar Palooza, che porta al Parco della Pace circa 20.000 persone a ogni edizione.</p>
+ </div>
+</section>
+
+<section class="band partner" id="partner">
+ <div class="wrap">
+  <img src="img/hp_palco_banner.jpg" alt="Il palco di Hangar Palooza con il pubblico" width="1440" height="970" loading="lazy">
+  <div>
+   <h2>Diventa partner del festival</h2>
+   <p style="margin-top:18px">Aziende, consorzi, banche e realtà del territorio possono essere al festival in molti modi:</p>
+   <ul>
+    <li>con il proprio marchio sui materiali, sul palco e sui social;</li>
+    <li>con uno stand, una degustazione o un’attività per il pubblico;</li>
+    <li>con un’area tematica o un laboratorio per famiglie la domenica;</li>
+    <li>dando il proprio nome al Chic-Nic o alla Notte dei giovani.</li>
+   </ul>
+   <p style="margin-top:14px">Ogni partnership la costruiamo insieme. Scrivici e ti mandiamo la proposta completa.</p>
+   <div class="pulsanti"><a class="btn pieno" href="#contatti">Contattaci</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contatti" id="contatti">
+ <div class="wrap">
+  <div>
+   <h2>Contatti</h2>
+   <p style="margin-top:18px">Per partner, sponsor, stampa, associazioni e chiunque voglia dare una mano al festival.</p>
+  </div>
+  <div class="recapiti">
+   <div><span>Mail</span><a href="mailto:info@primomaggiovicenza.it">info@primomaggiovicenza.it</a></div>
+   <div><span>Telefono</span><a href="tel:+393384783204">338 4783204</a></div>
+   <div><span>Referente</span><b>Marco Furegon</b></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <span>Festival del 1° Maggio · Vicenza, Parco della Pace · 30 aprile, 1 e 2 maggio 2027</span>
+  <span>Associazione Jamrock ETS, iscritta al RUNTS, sezione Altri enti del Terzo settore, rep. n. 175632 del 20/11/2026 · Via dei Cairoli 65, Vicenza · C.F. 95117820241</span>
+ </div>
+</footer>
+
+</body>
+</html>

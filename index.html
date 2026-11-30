@@ -100,6 +100,13 @@ a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
 .loghi .comune img{max-height:110px}
 .org{margin-top:28px;max-width:46em}
 
+.blocchi{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;margin:32px 0 36px}
+.blocco{background:#fff;padding:28px 30px 16px;border-top:8px solid var(--arancio)}
+.blocco.grande{border-top-color:var(--verde)}
+.colonna{display:grid;gap:24px;align-content:start}
+.colonna .blocco:last-child{border-top-color:var(--bordeaux)}
+.blocco h3{margin-bottom:14px}
+@media (max-width:900px){.blocchi{grid-template-columns:minmax(0,1fr)}}
 /* partner */
 .partner .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
 .partner img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
@@ -201,7 +208,7 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
  <div class="wrap">
   <div>
    <h2>Al Parco della Pace</h2>
-   <p style="margin-top:18px">Il festival si tiene al Parco della Pace, nato dove c’era l’aeroporto Dal Molin: 630.000 metri quadri di prati e percorsi aperti alla città. È lo stesso parco di Hangar Palooza, che organizziamo da tre edizioni.</p>
+   <p style="margin-top:18px">Il festival si tiene al Parco della Pace, nato dove c’era l’aeroporto Dal Molin: 630.000 metri quadri di prati e percorsi aperti alla città. È il parco che a settembre 2025 abbiamo inaugurato con Hangar Palooza.</p>
    <p>Ci saranno il palco principale, l’area conferenze, gli spazi di sindacati e associazioni, food truck e bar, le aree picnic, il mercatino e i gonfiabili per i più piccoli.</p>
    <img class="foto" src="img/hp_famiglie_parco.jpg" alt="Famiglie e aquiloni sulla collina del Parco della Pace" width="1286" height="861" loading="lazy">
   </div>
@@ -215,14 +222,30 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
 <section class="band chi" id="chi">
  <div class="wrap">
   <h2>Chi lo fa</h2>
-  <p class="lead">Il festival nasce da un tavolo comune tra il Comune di Vicenza e le tre confederazioni sindacali. L’organizzazione è dell’Associazione Jamrock.</p>
+  <div class="blocchi">
+   <article class="blocco grande">
+    <h3>Associazione Jamrock ETS</h3>
+    <p>Nel 2027 il Jamrock Festival arriverà alla quindicesima edizione. Oltre 20.000 persone ogni anno al Parco Fornaci, e altre 20.000 a ogni edizione di Hangar Palooza, fino alla grande inaugurazione di settembre 2025 che ha aperto il Parco della Pace a tutta la città. A guardarci indietro, lo spirito con cui un gruppo di ragazzotti ha fatto partire tutto da un garage è ancora quello.</p>
+    <p>Dietro questi numeri c’è un’associazione di volontari, l’Associazione Jamrock ETS, fatta però da persone che gli eventi li organizzano anche di mestiere.</p>
+    <p>Il Festival del 1° Maggio è la nostra nuova idea. Vogliamo mettere insieme musica, cultura, impegno sociale e i temi del lavoro, in una festa pensata per tutti: ragazzi, lavoratori, famiglie. L’abbiamo raccontata al Comune di Vicenza e a CGIL, CISL e UIL, e ha trovato subito il loro entusiasmo.</p>
+   </article>
+   <div class="colonna">
+    <article class="blocco">
+     <h3>CGIL, CISL e UIL</h3>
+     <p>Il 1° maggio appartiene a CGIL, CISL e UIL, e prima ancora a chi lavora. Per questo la giornata del sabato la scriviamo con loro: la cerimonia, i dibattiti, le storie e le voci che saliranno sul palco le decidono le tre confederazioni di Vicenza. È la Festa delle Lavoratrici e dei Lavoratori, e senza di loro non avrebbe senso farla.</p>
+    </article>
+    <article class="blocco">
+     <h3>Comune di Vicenza</h3>
+     <p>Il Comune di Vicenza il festival lo ha voluto quanto noi. La scelta del Parco della Pace e la volontà di costruire insieme a CGIL, CISL e UIL diversi momenti del programma danno ancora più forza ai temi del festival e al posto che avrà nella vita della città.</p>
+    </article>
+   </div>
+  </div>
   <div class="loghi">
    <div class="comune"><img src="img/comune_patrocinio.png" alt="Con il patrocinio della Città di Vicenza" width="1013" height="595" loading="lazy"></div>
    <div><img src="img/cgil.png" alt="CGIL" width="500" height="688" loading="lazy"></div>
    <div><img src="img/cisl.png" alt="CISL" width="700" height="700" loading="lazy"></div>
    <div><img src="img/uil.png" alt="UIL" width="440" height="386" loading="lazy"></div>
   </div>
-  <p class="org">Jamrock è l’associazione che a Vicenza organizza il Jamrock Festival, arrivato a quindici edizioni, e Hangar Palooza, che porta al Parco della Pace circa 20.000 persone a ogni edizione.</p>
  </div>
 </section>
 

@@ -123,6 +123,13 @@ a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
 .recapiti span{font-weight:700;color:var(--giallo);width:4.5em;flex:none}
 .recapiti a,.recapiti b{font-size:20px;color:var(--crema);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
 .recapiti a:hover{text-decoration:underline}
+.recapiti a.secondaria{font-size:17px;font-weight:600}
+.recapiti .social{display:flex;gap:12px;width:auto;color:inherit;font-weight:400}
+.recapiti .social a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--crema);color:var(--bordeaux)}
+.recapiti .social a:hover{background:var(--giallo);text-decoration:none}
+.recapiti .social svg{width:22px;height:22px;fill:currentColor}
+.cinque{margin-top:18px;padding-top:18px;border-top:1px solid rgba(253,248,242,.3);font-size:16px}
+.cinque b{color:var(--crema)}
 
 footer{background:var(--verde);color:#CFE0D3;font-size:14px}
 footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -279,6 +286,14 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
   </div>
   <div class="recapiti">
    <div><span>Mail</span><a href="mailto:info@primomaggiovicenza.it">info@primomaggiovicenza.it</a></div>
+   <div><span>Oppure</span><a class="secondaria" href="mailto:info@jamrockfestival.it">info@jamrockfestival.it</a></div>
+   <div><span>Social</span>
+    <span class="social">
+     <a href="https://www.facebook.com/jamrockfestival/" target="_blank" rel="noopener" aria-label="Jamrock Festival su Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+     <a href="https://www.instagram.com/jamrockfestival_/" target="_blank" rel="noopener" aria-label="Jamrock Festival su Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+    </span>
+   </div>
+   <p class="cinque">Nella dichiarazione dei redditi puoi destinare il tuo 5x1000 all’Associazione Jamrock ETS: basta la firma e il nostro codice fiscale, <b>95117820241</b>. Ci aiuti a sostenere i nostri progetti e i nostri eventi, compreso questo.</p>
   </div>
  </div>
 </section>

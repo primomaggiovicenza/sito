@@ -99,6 +99,9 @@ a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
 .loghi div{background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;min-height:170px}
 .loghi img{max-height:120px;width:auto;object-fit:contain}
 .loghi .comune img{max-height:110px}
+.loghi a{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.loghi div{transition:box-shadow .2s}
+.loghi div:hover{box-shadow:0 0 0 3px var(--arancio)}
 .org{margin-top:28px;max-width:46em}
 
 .blocchi{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;margin:32px 0 36px}
@@ -251,11 +254,11 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
    </div>
   </div>
   <div class="loghi">
-   <div class="jr"><img src="img/jamrock.png" alt="Jamrock Festival, Associazione Jamrock ETS" width="900" height="537" loading="lazy"></div>
-   <div class="comune"><img src="img/comune_patrocinio.png" alt="Con il patrocinio della Città di Vicenza" width="1013" height="595" loading="lazy"></div>
-   <div><img src="img/cgil.png" alt="CGIL" width="500" height="688" loading="lazy"></div>
-   <div><img src="img/cisl.png" alt="CISL" width="700" height="700" loading="lazy"></div>
-   <div><img src="img/uil.png" alt="UIL" width="440" height="386" loading="lazy"></div>
+   <div class="jr"><a href="https://www.jamrockfestival.it/" target="_blank" rel="noopener" title="Sito di Jamrock Festival"><img src="img/jamrock.png" alt="Jamrock Festival, Associazione Jamrock ETS" width="900" height="537" loading="lazy"></a></div>
+   <div class="comune"><a href="https://www.comune.vicenza.it/" target="_blank" rel="noopener" title="Sito di Comune di Vicenza"><img src="img/comune_patrocinio.png" alt="Con il patrocinio della Città di Vicenza" width="1013" height="595" loading="lazy"></a></div>
+   <div><a href="https://www.cgilvicenza.it/" target="_blank" rel="noopener" title="Sito di CGIL Vicenza"><img src="img/cgil.png" alt="CGIL" width="500" height="688" loading="lazy"></a></div>
+   <div><a href="https://www.cislvicenza.it/" target="_blank" rel="noopener" title="Sito di CISL Vicenza"><img src="img/cisl.png" alt="CISL" width="700" height="700" loading="lazy"></a></div>
+   <div><a href="https://uilveneto.it/sedi/vicenza/" target="_blank" rel="noopener" title="Sito di UIL Vicenza"><img src="img/uil.png" alt="UIL" width="440" height="386" loading="lazy"></a></div>
   </div>
  </div>
 </section>

@@ -57,6 +57,16 @@ nav ul a{text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;displ
 nav ul a:hover,nav ul a:focus-visible{color:var(--giallo)}
 a:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
 
+/* programma */
+.programma{background:var(--giallo);position:relative;overflow:hidden}
+.programma .wrap{position:relative;z-index:1}
+.programma .archi{position:absolute;top:0;right:0;width:clamp(220px,34vw,460px);height:auto}
+.programma .occhiello{font:700 15px/1 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);margin-bottom:16px}
+.programma h2{font-size:clamp(40px,6.4vw,84px);max-width:11em}
+.programma .sottotitolo{font-size:clamp(19px,2vw,23px);max-width:30em;margin:22px 0 30px;color:#2B2A12}
+.btn.social{background:var(--verde);color:var(--crema);gap:10px}
+.btn.social svg{width:20px;height:20px;fill:currentColor}
+@media (max-width:600px){.programma .archi{opacity:.35}}
 /* apertura */
 .hero{position:relative;overflow:hidden;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(56px,7vw,96px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;position:relative;z-index:1}
@@ -158,6 +168,7 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
   <a class="marchio" href="#inizio">1° Maggio Vicenza</a>
   <ul>
    <li><a href="#festival">Il festival</a></li>
+   <li><a href="#programma">Programma</a></li>
    <li><a href="#parco">Il parco</a></li>
    <li><a href="#chi">Chi lo fa</a></li>
    <li><a href="#partner">Partner</a></li>
@@ -181,7 +192,7 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
    <p class="quando">Vicenza, Parco della Pace<br>30 aprile, 1 e 2 maggio 2027</p>
    <p class="intro">Tre giorni al Parco della Pace, sul ponte del 1° maggio. Il venerdì sera è fatto per divertirsi, con tanta musica. Il sabato è la Festa delle Lavoratrici e dei Lavoratori, la domenica si stende la coperta sul prato. Il sabato e la domenica si entra con un’offerta minima.</p>
    <div class="pulsanti">
-    <a class="btn pieno" href="#festival">Il programma</a>
+    <a class="btn pieno" href="#programma">Il programma</a>
     <a class="btn vuoto" href="#partner">Diventa partner</a>
    </div>
   </div>
@@ -212,6 +223,23 @@ footer .wrap{padding:28px max(5vw,18px);display:flex;justify-content:space-betwe
     <p>Voi portate la coperta, noi pensiamo a tutto il resto. Si ascolta musica. Per i bambini ci sono laboratori, spettacoli e gonfiabili, e poi il mercato dei produttori e degli artigiani vicentini e tanto altro.</p>
     <p class="tag">Ingresso con offerta di 1 €</p>
    </article>
+  </div>
+ </div>
+</section>
+
+<section class="band programma" id="programma">
+ <svg class="archi" viewBox="0 0 400 400" aria-hidden="true">
+  <circle cx="400" cy="0" r="380" fill="none" stroke="#F8580E" stroke-width="34"/>
+  <circle cx="400" cy="0" r="290" fill="none" stroke="#075C49" stroke-width="34"/>
+  <circle cx="400" cy="0" r="200" fill="none" stroke="#880107" stroke-width="34"/>
+ </svg>
+ <div class="wrap">
+  <p class="occhiello">Programma del Festival</p>
+  <h2>Grandi cose all’orizzonte...</h2>
+  <p class="sottotitolo">Sta nascendo qualcosa di grande! Restate connessi con noi e seguiteci sui nostri social, per essere sempre aggiornati.</p>
+  <div class="pulsanti">
+   <a class="btn social" href="https://www.instagram.com/jamrockfestival_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>Instagram</a>
+   <a class="btn social" href="https://www.facebook.com/jamrockfestival/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>Facebook</a>
   </div>
  </div>
 </section>
